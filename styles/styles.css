@@ -173,7 +173,7 @@ button{
 
 .about-us img{
 	padding: 1.5%;
-	width: 450px;
+	width: 490px;
 }
 
 
@@ -215,7 +215,7 @@ button{
 }
 
 .digital img{
-	width: 462px;
+	width: 488px;
 }
 
 .marketing{
@@ -234,7 +234,7 @@ button{
 }
 
 .marketing img{
-	width: 462px;
+	width: 488px;
 }
 
 .video{
@@ -254,7 +254,7 @@ button{
 }
 
 .video img{
-	width: 462px;
+	width: 488px;
 }
 
 .web{
@@ -274,7 +274,7 @@ button{
 }
 
 .web img{
-	width: 462px;
+	width: 488px;
 }
 
 .print{
@@ -294,7 +294,7 @@ button{
 }
 
 .print img{
-	width: 462px;
+	width: 488px;
 }
 
 /* ********************************/
@@ -353,21 +353,15 @@ button{
 }
 
 .john{
-	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-rows: 1fr;
 	background-color: #ffe6ac;
 	margin: 1.5%;
 }
 
-.john img{
-	width: 467px;
-}
 
 .john h3{
 	font-size: 30px;
 	font-weight: 700;
-	padding: 2%;
+	padding: 2.5%;
 }
 
 .john h4{
@@ -375,11 +369,46 @@ button{
 	padding-left: 2%;
 }
 
-br{
-	color: 2px solid#c78c06;
+
+hr{
+	border: none;
+	height: 2px;
+	background-color: #c78c06;
 }
 
 .john p{
 	font-size: 13px;
 	padding: 1.5%;
 }
+
+.john img{
+	width: 488px;
+}
+
+.bob{
+	background-color: #ffe6ac;
+	margin: 1.5%;
+}
+
+.bob h3{
+	font-size: 30px;
+	font-weight: 700;
+	padding: 2.5%;
+}
+
+.bob h4{
+	font-weight: 700;
+	padding-left: 2%;
+}
+
+.bob img{
+	width: 488px;
+}
+
+
+
+/* ********************************/
+	/* CONTACT US SECTION */
+/******************************** */
+
+
