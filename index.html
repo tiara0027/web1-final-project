@@ -13,11 +13,12 @@
 <body>
     <div class="container">
         <header>
+            <div class="min">
          <!-- prompt to add the nav,ul and li:in the body, add 5 nav with ul and li inside each nav -->
                <div class="logo"> 
                     <img src="images/logo.png" alt="logo">
                </div> 
-                <nav>
+                <nav class="il">
                     <ul>
                         <li>Home</li>
                         <li>About Us</li>
@@ -26,10 +27,14 @@
                         <li>Contact</li>
                     </ul>
                 </nav>
-                <form action="images/logo.png">
-                    <input type="text" name="research" id="research" placeholder="search">
-                    <!-- <button type="submit" class="search-bar"> <i class="fa-solid fa-magnifying-glass"></i></button> -->
-                </form>
+                <div class="search">
+                    <form action="images/logo.png">
+                        <input type="text" name="research" id="research" placeholder="search">
+                        <button type="submit" >🔍︎</button>
+                        <!-- where i found the icon https://emojicombos.com/magnifying-glass -->
+                    </form>
+                </div>
+            </div>
             <!-- <div class="search-bar">
                 <label for="research"></label>
                 <input type="text" name="research" id="research" placeholder="search">
@@ -48,44 +53,48 @@
         </header>
         <main>
             <section class="about-us">
-                <img src="images/about-us.jpg" alt="about-us picture">
-                <h2>About Us</h2>
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae culpa nobis veritatis quia maxime, unde praesentium laudantium fuga. Maxime blanditiis laudantium</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto distinctio id doloremque corrupti necessitatibus hic quibusdam inventore amet cum suscipit.</p>
+                <div class="about">
+                    <img src="images/about-us.jpg" alt="about-us picture">
+                    <h2>About Us</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae culpa nobis veritatis quia maxime, unde praesentium laudantium fuga. Maxime blanditiis laudantium</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto distinctio id doloremque corrupti necessitatibus hic quibusdam inventore amet cum suscipit.</p>
+                </div>
             </section>
             <section class="our-services">
                 <!-- Prompt to add the needed codes for the second section:in the div, add a h2, five nav. in each nav, add a img, h3, p, and button -->
                 <h2>Our Services</h2>
-                <div class="digital">
-                    <img src="images/digital.jpg" alt="digital transformation">
-                    <h3>Digital Transformation</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
-                    <button>Digital Plans ▶</button>
-                </div>
-                <div class="marketing">
-                    <img src="images/marketing.jpg" alt="marketing">
-                    <h3>Marketing</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
-                    <button>Marketing Plans ▶</button>
-                </div>
-                <div class="video">
-                    <img src="images/video.jpg" alt="video production">
-                    <h3>Video Production</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
-                    <button>Video Plans ▶</button>
-                </div>
-                <div class="web">
-                    <img src="images/web.jpg" alt="web development">
-                    <h3>Web Development</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
-                    <button>Web Plans ▶</button>
-                </div>
-                <div class="print">
-                    <img src="images/print.jpg" alt="print services">
-                    <h3>Print</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
-                    <button>Print Plans ▶</button>
-                </div>
+                <article>
+                    <div class="digital">
+                        <img src="images/digital.jpg" alt="digital transformation">
+                        <h3>Digital Transformation</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
+                        <button>Digital Plans ▶</button>
+                    </div>
+                    <div class="marketing">
+                        <img src="images/marketing.jpg" alt="marketing">
+                        <h3>Marketing</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
+                        <button>Marketing Plans ▶</button>
+                    </div>
+                    <div class="video">
+                        <img src="images/video.jpg" alt="video production">
+                        <h3>Video Production</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
+                        <button>Video Plans ▶</button>
+                    </div>
+                    <div class="web">
+                        <img src="images/web.jpg" alt="web development">
+                        <h3>Web Development</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
+                        <button>Web Plans ▶</button>
+                    </div>
+                    <div class="print">
+                        <img src="images/print.jpg" alt="print services">
+                        <h3>Print</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?</p>
+                        <button>Print Plans ▶</button>
+                    </div>
+                </article>
             </section>
             <!-- the "our services" section was a repetition so it was kinda easy -->
             <!-- i keep on adding div and nav so that i can add a class on each, therefore it will be easier for me to target what i excatly need to change in css  -->
@@ -98,71 +107,81 @@
             </section>
             <section class="our-team">
                 <h2>Our Team</h2>
-                <div class="john">
-                    <img src="images/john.jpg" alt="john doe">
-                    <h3>john Doe</h3>
-                    <h4>CEO and Co-owner</h4><hr>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque magnam molestiae amet ad aliquam quaerat magni exercitationem sint, sequi laudantium unde deserunt praesentium odit quibusdam.</p>
-                </div>
-                <div class="bob">
-                    <img src="images/bob.jpg" alt="Bob rite">
-                    <h3>Bob Rite</h3>
-                    <h4>CFO and Co-owner</h4><hr>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque magnam molestiae amet ad aliquam quaerat magni exercitationem sint, sequi laudantium unde deserunt praesentium odit quibusdam.</p>
-                </div>
+                    <div class="john">
+                        <div>
+                            <img src="images/john.jpg" alt="john doe">
+                        </div>
+                        <div>
+                            <h3>john Doe</h3>
+                            <h4>CEO and Co-owner</h4><hr>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque magnam molestiae amet ad aliquam quaerat magni exercitationem sint, sequi laudantium unde deserunt praesentium odit quibusdam.</p>
+                        </div>
+                    </div>
+                    <div class="bob">
+                        <div class="bob-img">
+                            <img src="images/bob.jpg" alt="Bob rite">
+                        </div>
+                        <div>
+                            <h3>Bob Rite</h3>
+                            <h4>CFO and Co-owner</h4><hr>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati neque magnam molestiae amet ad aliquam quaerat magni exercitationem sint, sequi laudantium unde deserunt praesentium odit quibusdam.</p>
+                        </div>
+                    </div>
             </section>
             <!-- i will be adding the classes while doing the css, therefore it will be easier -->
-            <section class="Contact">
-                    <h2>Contact Us</h2>
-                    <h3>Send us a Message</h3>
-                <div>
-                    <label for="name">Full Name</label><br>
-                    <form action="images/logo.png">
-                        <input type="text" id="name">
-                    </form>
+            <section class="appel">
+                <div class="Contact">
+                        <h2>Contact Us</h2>
+                        <h3>Send us a Message</h3>
+                    <nav class="us">    
+                        <div>
+                            <label for="name">Full Name</label><br>
+                            <form action="images/logo.png">
+                                <input type="text" id="name">
+                            </form>
+                        </div>
+                        <div>
+                            <label for="email">Email</label><br>
+                            <form action="images/logo.png">
+                                <input type="text" id="email">
+                            </form>
+                        </div>
+                        <div>
+                            <label for="message">Message</label><br>
+                            <form action="images/logo.png">
+                                <textarea name="message" id="message"></textarea>
+                            </form>
+                        </div>
+                        <div>
+                            <button type="submit">send</button>
+                        </div>
+                    </nav>
                 </div>
-                <div>
-                    <label for="email">Email</label><br>
-                    <form action="images/logo.png">
-                        <input type="text" id="email">
-                    </form>
+                <div class="table">
+                    <h2>Hours of operation</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Days</th>
+                                <th>Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday - friday</td>
+                                <td>9 AM - 6 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Saturday - Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-                <div>
-                    <label for="message">Message</label><br>
-                    <form action="images/logo.png">
-                        <textarea name="message" id="message"></textarea>
-                    </form>
+                <div class="Location">
+                    <h2>Location</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2804.0210709151693!2d-75.76052097390176!3d45.34838692107244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salgonquin%20college!5e0!3m2!1sfr!2sca!4v1797273022117!5m2!1sfr!2sca" width="475" height="340" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
-                <div>
-                    <button type="submit">send</button>
-                </div>
-            </section>
-            <section class="table">
-                 <h2>Hours of operation</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Days</th>
-                            <th>Hours</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Monday - friday</td>
-                            <td>9 AM - 6 PM</td>
-                        </tr>
-                        <tr>
-                            <td>Saturday - Sunday</td>
-                            <td>Closed</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-            <section class="Location">
-            <h2>Location</h2>
-            </section>
-            <section class="map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2804.0210709151693!2d-75.76052097390176!3d45.34838692107244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salgonquin%20college!5e0!3m2!1sfr!2sca!4v1797273022117!5m2!1sfr!2sca" width="475" height="340" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </section>
         </main>
         <footer>
